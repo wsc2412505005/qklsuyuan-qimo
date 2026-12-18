@@ -1,0 +1,736 @@
+/* 企业级后台主题：中性色 + 蓝色主色，扁平、紧凑，去除装饰性渐变 */
+:root {
+  --primary: #2563eb;
+  --primary-strong: #1d4ed8;
+  --primary-soft: #3b82f6;
+  --primary-50: #eff6ff;
+  --primary-100: #dbeafe;
+  --ink: #111827;
+  --ink-soft: #374151;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --line-soft: #f3f4f6;
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --danger: #dc2626;
+  --warning: #ca8a04;
+  --success: #16a34a;
+  --radius: 6px;
+  --radius-lg: 8px;
+  --shadow-sm: none;
+  --shadow-md: 0 8px 24px rgba(17, 24, 39, 0.12);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 13px;
+  background-image: none;
+}
+
+.eyebrow {
+  display: none !important;
+}
+
+/* ---------- 侧边栏 ---------- */
+.sidebar {
+  width: 224px;
+  padding: 16px 12px;
+  gap: 14px;
+  color: var(--ink);
+  background: #ffffff;
+  border-right: 1px solid var(--line);
+}
+.sidebar::before {
+  display: none;
+}
+.sidebar-head {
+  padding: 2px 6px 10px;
+}
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #ffffff;
+  background: var(--primary);
+  box-shadow: none;
+}
+.brand-mark.large {
+  width: 40px;
+  height: 40px;
+  font-size: 19px;
+  border-radius: 8px;
+}
+.brand-text strong {
+  font-size: 15px;
+  color: var(--ink);
+}
+.brand-text small {
+  font-size: 11px;
+  color: var(--muted);
+}
+.nav-title {
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #9ca3af;
+  letter-spacing: 0.02em;
+}
+.nav-item {
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: #4b5563;
+  font-size: 13px;
+}
+.nav-item:hover {
+  color: var(--ink);
+  background: #f3f4f6;
+}
+.nav-item.active {
+  color: var(--primary-strong);
+  background: var(--primary-50);
+  font-weight: 600;
+}
+.nav-icon {
+  width: 16px;
+  height: 16px;
+}
+.sidebar-foot-card {
+  color: var(--ink-soft);
+  background: #f9fafb;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 10px;
+}
+.sidebar-foot-card small {
+  color: var(--muted);
+}
+.sidebar-version {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+/* ---------- 顶栏与内容区 ---------- */
+.topbar {
+  height: 56px;
+  padding: 0 24px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+  box-shadow: none;
+}
+.topbar-heading h1 {
+  font-size: 15px;
+  font-weight: 600;
+}
+.topbar-heading p {
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.role-chip {
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #4b5563;
+  background: #f3f4f6;
+  border: 1px solid var(--line);
+}
+.user-chip .avatar {
+  color: var(--primary-strong);
+  background: var(--primary-50);
+}
+.content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 24px 48px;
+}
+.page-head {
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+.page-head h2 {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.page-desc {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.page-actions {
+  gap: 8px;
+}
+
+/* ---------- 按钮与表单 ---------- */
+.btn {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: none;
+}
+.btn-lg {
+  height: 38px;
+  padding: 0 18px;
+}
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+.btn-primary:hover {
+  background: var(--primary-strong);
+  border-color: var(--primary-strong);
+}
+.btn-outline {
+  color: var(--ink-soft);
+  background: #ffffff;
+  border-color: #d1d5db;
+}
+.btn-outline:hover {
+  color: var(--ink);
+  border-color: #9ca3af;
+  background: #f9fafb;
+}
+.input,
+.select,
+textarea {
+  height: 34px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+  box-shadow: none;
+}
+.input:focus,
+.select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+}
+.field label {
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+/* ---------- 卡片、工具栏、表格 ---------- */
+.card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: none;
+}
+.card-head {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.card-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+.card-sub {
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.toolbar-card {
+  padding: 12px 16px;
+  margin-bottom: 12px;
+}
+.toolbar {
+  gap: 12px;
+}
+.data-table th {
+  height: 40px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  background: #fafafa;
+  border-bottom: 1px solid var(--line);
+}
+.data-table td {
+  padding: 10px 12px;
+  font-size: 13px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.data-table tbody tr:hover {
+  background: #fafafa;
+}
+.table-card {
+  overflow: hidden;
+}
+.cell-strong {
+  font-weight: 600;
+}
+.count-chip {
+  border-radius: 4px;
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+/* ---------- 看板指标卡 ---------- */
+.stat-grid {
+  gap: 12px;
+}
+.stat-card {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #ffffff;
+  box-shadow: none;
+}
+.stat-card::after {
+  display: none;
+}
+.stat-top {
+  margin-bottom: 8px;
+}
+.stat-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  color: #4b5563;
+  background: #f3f4f6;
+}
+.stat-icon svg {
+  width: 16px;
+  height: 16px;
+}
+.stat-trend {
+  font-size: 11px;
+  color: #9ca3af;
+}
+.stat-value {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.stat-label {
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ---------- 状态标签、弹窗 ---------- */
+.pill,
+.status-pill,
+.count-chip {
+  border-radius: 4px;
+}
+.modal-card,
+.app-modal-card {
+  border-radius: 8px;
+  box-shadow: var(--shadow-md);
+}
+
+/* ---------- 批次详情：深色扁平头图 ---------- */
+.detail-hero {
+  background: #111827;
+  background-image: none;
+}
+.detail-hero::after {
+  display: none;
+}
+
+/* ---------- 登录页 ---------- */
+.login-page {
+  grid-template-columns: 44% 56%;
+  background: #ffffff;
+}
+.login-hero {
+  background: #0f172a;
+  background-image: none;
+}
+.login-hero::after,
+.login-hero-grid {
+  display: none;
+}
+.login-hero-content h1 {
+  font-size: 30px;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+.login-hero-desc {
+  color: #cbd5e1;
+  font-size: 13px;
+}
+.login-features li {
+  color: #e2e8f0;
+  font-size: 13px;
+}
+.login-panel {
+  background: #f7f8fa;
+}
+.login-card {
+  width: 400px;
+  padding: 32px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: none;
+}
+.login-head h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+.login-head p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.demo-account {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #ffffff;
+}
+.demo-account:hover {
+  border-color: var(--primary);
+  background: var(--primary-50);
+}
+
+/* ---------- 公开溯源页 ---------- */
+.trace-topbar {
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+}
+.trace-main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.trace-search-hero {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #ffffff;
+  background-image: none;
+  box-shadow: none;
+}
+.trace-search-hero h1 {
+  font-size: 22px;
+  letter-spacing: 0;
+}
+.trace-search-hero p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.trace-guide article {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #ffffff;
+}
+.trace-product-card {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 960px) {
+  .sidebar {
+    width: 224px;
+  }
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================
+   按钮交互体系：统一圆角、状态配色与动效
+   ============================================================ */
+:root {
+  /* 圆角随尺寸等比缩放，视觉曲率一致：小 6 / 中 8 / 大 10 */
+  --btn-r-sm: 6px;
+  --btn-r-md: 8px;
+  --btn-r-lg: 10px;
+  /* 动效时长控制在 150ms - 300ms */
+  --btn-dur: 180ms;
+  --btn-dur-fast: 150ms;
+  --btn-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --btn-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --btn-ring: 0 0 0 3px rgba(37, 99, 235, 0.32);
+  --btn-ring-danger: 0 0 0 3px rgba(220, 38, 38, 0.28);
+}
+
+.btn {
+  border-radius: var(--btn-r-md);
+  transition:
+    background-color var(--btn-dur) var(--btn-ease),
+    border-color var(--btn-dur) var(--btn-ease),
+    color var(--btn-dur) var(--btn-ease),
+    box-shadow var(--btn-dur) var(--btn-ease),
+    transform var(--btn-dur-fast) var(--btn-ease-out);
+  transform: translateZ(0);
+  will-change: auto;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.btn-sm {
+  border-radius: var(--btn-r-sm);
+}
+
+.btn-lg {
+  border-radius: var(--btn-r-lg);
+}
+
+/* 默认（次级）按钮 */
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px) scale(1.015);
+  box-shadow: 0 2px 6px rgba(17, 24, 39, 0.08);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(0) scale(0.97);
+  transition-duration: var(--btn-dur-fast);
+}
+
+.btn:focus-visible {
+  outline: none;
+  box-shadow: var(--btn-ring);
+}
+
+/* 满宽按钮只上浮不放大，避免溢出容器 */
+.btn-block:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+/* 主按钮 */
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+  box-shadow: 0 1px 2px rgba(37, 99, 235, 0.24);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--primary-strong);
+  border-color: var(--primary-strong);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+}
+
+.btn-primary:active:not(:disabled) {
+  background: #1e40af;
+  border-color: #1e40af;
+  box-shadow: 0 1px 2px rgba(30, 64, 175, 0.3);
+}
+
+/* 描边按钮 */
+.btn-outline {
+  background: #ffffff;
+  border-color: #d1d5db;
+  color: var(--ink-soft);
+}
+
+.btn-outline:hover:not(:disabled) {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  color: var(--ink);
+  box-shadow: 0 2px 6px rgba(17, 24, 39, 0.06);
+}
+
+.btn-outline:active:not(:disabled) {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+  box-shadow: none;
+}
+
+/* 幽灵按钮 */
+.btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--muted);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: #f3f4f6;
+  color: var(--ink);
+  box-shadow: none;
+}
+
+.btn-ghost:active:not(:disabled) {
+  background: #e5e7eb;
+  color: var(--ink);
+  box-shadow: none;
+}
+
+/* 危险按钮 */
+.btn-danger {
+  background: var(--danger);
+  background-image: none;
+  border-color: var(--danger);
+  color: #ffffff;
+  box-shadow: 0 1px 2px rgba(220, 38, 38, 0.24);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #b91c1c;
+  border-color: #b91c1c;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.26);
+}
+
+.btn-danger:active:not(:disabled) {
+  background: #991b1b;
+  border-color: #991b1b;
+  box-shadow: 0 1px 2px rgba(153, 27, 27, 0.3);
+}
+
+.btn-danger:focus-visible {
+  box-shadow: var(--btn-ring-danger);
+}
+
+/* 禁用态：不发散、不位移、保持可读对比 */
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+  filter: saturate(0.85);
+}
+
+/* ---------- 小型交互控件统一反馈 ---------- */
+.page-btn,
+.icon-btn,
+.mini-btn {
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color var(--btn-dur) var(--btn-ease),
+    border-color var(--btn-dur) var(--btn-ease),
+    color var(--btn-dur) var(--btn-ease),
+    box-shadow var(--btn-dur) var(--btn-ease),
+    transform var(--btn-dur-fast) var(--btn-ease-out);
+}
+
+.page-btn:hover:not(:disabled) {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  color: var(--ink);
+}
+
+.page-btn:active:not(:disabled),
+.icon-btn:active:not(:disabled),
+.mini-btn:active:not(:disabled) {
+  transform: scale(0.94);
+}
+
+/* 文字链接按钮：以颜色与下划线为主，不做缩放以免抖动 */
+.link-btn {
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    color var(--btn-dur) var(--btn-ease),
+    opacity var(--btn-dur) var(--btn-ease);
+}
+
+.link-btn:active:not(:disabled) {
+  opacity: 0.68;
+}
+
+.link-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* 密码显隐按钮需保留垂直居中位移 */
+.password-toggle {
+  transition:
+    background-color var(--btn-dur) var(--btn-ease),
+    color var(--btn-dur) var(--btn-ease),
+    transform var(--btn-dur-fast) var(--btn-ease-out);
+}
+
+.password-toggle:active {
+  transform: translateY(-50%) scale(0.94);
+}
+
+.password-toggle:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+/* 提示条关闭按钮 */
+.toast-close {
+  transition:
+    color var(--btn-dur) var(--btn-ease),
+    opacity var(--btn-dur) var(--btn-ease);
+}
+
+.toast-close:active {
+  opacity: 0.6;
+}
+
+/* 键盘可访问性：非 .btn 类按钮统一焦点环 */
+.page-btn:focus-visible,
+.icon-btn:focus-visible,
+.mini-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--btn-ring);
+}
+
+/* 触屏设备：取消 hover 位移，避免点击后样式残留 */
+@media (hover: none) {
+  .btn:hover:not(:disabled) {
+    transform: none;
+    box-shadow: none;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--primary);
+    border-color: var(--primary);
+  }
+  .btn-danger:hover:not(:disabled) {
+    background: var(--danger);
+    border-color: var(--danger);
+  }
+  .btn-outline:hover:not(:disabled) {
+    background: #ffffff;
+    border-color: #d1d5db;
+  }
+  .btn-ghost:hover:not(:disabled) {
+    background: transparent;
+  }
+  .btn:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+}
+
+/* 小屏触控：保证可点区域不小于 36px，同时保持圆角比例 */
+@media (max-width: 640px) {
+  .btn {
+    min-height: 36px;
+  }
+  .icon-btn,
+  .page-btn {
+    min-width: 36px;
+    min-height: 36px;
+  }
+}
+
+/* 低端/省电与无障碍：减少动效时关闭位移与过渡，仅保留即时状态变化 */
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .page-btn,
+  .icon-btn,
+  .mini-btn,
+  .link-btn,
+  .password-toggle,
+  .toast-close {
+    transition-duration: 0.01ms !important;
+  }
+  .btn:hover:not(:disabled),
+  .btn:active:not(:disabled),
+  .page-btn:active:not(:disabled),
+  .icon-btn:active:not(:disabled),
+  .mini-btn:active:not(:disabled),
+  .password-toggle:active {
+    transform: none;
+  }
+  .spinner {
+    animation-duration: 1.4s;
+  }
+}
+
+

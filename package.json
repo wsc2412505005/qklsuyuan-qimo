@@ -1,0 +1,23 @@
+{
+  "name": "ftp-trace-platform",
+  "version": "2.0.0",
+  "private": true,
+  "description": "基于 JS 联盟链的自贸港跨境商品溯源与存证系统（contracts / backend / frontend 三段式）",
+  "scripts": {
+    "install:all": "npm --prefix contracts install && npm --prefix backend install && npm --prefix frontend install",
+    "chain:nodes": "node contracts/index.js --all",
+    "chain:demo": "npm --prefix contracts run demo",
+    "dev:backend": "npm --prefix backend run dev",
+    "start:backend": "npm --prefix backend start",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:api": "npm --prefix backend test",
+    "demo": "node demo/run-demo.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0"
+  }
+}
